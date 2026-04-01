@@ -32,3 +32,11 @@ I include my ESPhome config file that break down  recieved frame.
 You can check attached config for it.
 
 fields ERR1 - 3 - no idea what are for, but when acu is below treshold, they are set to TRUE.
+
+what can be read:
+  * solar-on, main-on, battery-on, charge-on, bypass-on
+  * mode USP | ECO
+  * timmer ?
+  *  voltage,
+  *  amps,
+  *  temperature ? (propably not)
